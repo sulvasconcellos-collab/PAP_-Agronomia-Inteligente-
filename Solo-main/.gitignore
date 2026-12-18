@@ -1,0 +1,11 @@
+# Aplicativo
+Aplicativo/node_modules/
+Aplicativo/android/
+Aplicativo/ios/
+Aplicativo/.expo/
+Aplicativo/dist/
+# Firmware
+Codigo/Firmware/.pio/
+Codigo/Firmware/test/host/build/
+Codigo/Firmware/test/host/.deps/
+.DS_Store

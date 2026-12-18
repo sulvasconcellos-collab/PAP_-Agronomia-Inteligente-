@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "Domótica",
+    "slug": "domotica-irrigacao",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0D1520",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D1520"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "br.edu.domotica.irrigacao"
+    },
+    "android": {
+      "package": "br.edu.domotica.irrigacao",
+      "adaptiveIcon": {
+        "backgroundColor": "#0D1520",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.BLUETOOTH",
+        "android.permission.BLUETOOTH_ADMIN",
+        "android.permission.BLUETOOTH_CONNECT"
+      ]
+    },
+    "plugins": [
+      [
+        "react-native-ble-plx",
+        {
+          "isBackgroundEnabled": true,
+          "modes": [
+            "central"
+          ],
+          "neverForLocation": true,
+          "bluetoothAlwaysPermission": "O Domótica usa o Bluetooth para falar com o ESP32 do sistema de irrigação."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#52C878"
+        }
+      ],
+      "expo-dev-client"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "cd23e501-e3f5-4255-b720-62e896febfe8"
+      }
+    },
+    "owner": "aruas"
+  }
+}
